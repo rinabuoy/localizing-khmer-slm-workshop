@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model outputs produced by the notebooks
+qwen_lora/
+unsloth_finetune/
+qwen_finetune/
+outputs/
+*.gguf
+*.safetensors
+
+# Secrets
+.env
